@@ -1,6 +1,6 @@
 package arrays;
 
-public class reverse {
+public class Reverse {
 
     // To Revern an array pass it to function for swaping for without creating extra array in memory. Because array use funcation by reference.
     // In function create two intger and assign 0th and last index respectivly. After apply swapping logic while first is less than last.
